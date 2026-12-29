@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>NEXO Ciencia · Universo científico</title>
+  <link rel="stylesheet" href="immersive.css">
+</head>
+<body>
+  <main id="universe" aria-label="Universo científico sintético">
+    <div id="map"></div>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="map-fallback" hidden>El mapa no está disponible. Abre Buscar para recorrer los documentos en lista.</div>
+    <header class="top">
+      <button class="identity" id="home" aria-label="NEXO Ciencia, volver a explorar">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="wordmark">NEXO<span> ciencia</span><small>UNIVERSO · UNA PUNO</small></span>
+      </button>
+      <button class="search-pill" id="search-open" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span>Buscar investigaciones</span><kbd>/</kbd>
+      </button>
+      <button class="context-btn" id="filters-open" aria-label="Abrir filtros" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/></svg>
+        <span>Filtros</span><i id="filter-dot" hidden></i>
+      </button>
+    </header>
+
+    <aside class="mode-note" id="mode-note"><span class="signal"></span> <strong>24 ejemplos</strong><span class="note-separator">·</span> <span>Demostración sintética</span></aside>
+    <div class="map-tools" aria-label="Controles del universo">
+      <button id="zoom-in" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button id="zoom-out" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <button id="fit" aria-label="Encuadrar universo" title="Encuadrar"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><circle cx="12" cy="12" r="3"/></svg></button>
+    </div>
+
+    <section class="sheet search-sheet" id="search-sheet" hidden aria-label="Búsqueda y resultados" tabindex="-1">
+      <div class="sheet-grip"></div><div class="sheet-head"><div><span class="eyebrow">EXPLORAR</span><h1>Encuentra una idea</h1></div><button class="close" data-close aria-label="Cerrar búsqueda">×</button></div>
+      <div class="query-wrap"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="query" type="search" placeholder="Título, tema o palabra clave…" aria-label="Buscar investigaciones sintéticas"><button id="query-clear" aria-label="Limpiar búsqueda">×</button></div>
+      <div class="sheet-section"><div class="section-caption"><span id="search-count"></span><button id="search-filter" class="ghost">Refinar resultados</button></div><div id="search-results" class="scroll-results"></div></div>
+    </section>
+
+    <section class="sheet search-sheet" id="filter-sheet" hidden aria-label="Filtros" tabindex="-1">
+      <div class="sheet-grip"></div><div class="sheet-head"><div><span class="eyebrow">EXPLORAR</span><h1>Refina tu universo</h1></div><button class="close" data-close aria-label="Cerrar filtros">×</button></div>
+      <div class="sheet-section"><label class="field-label">Tema</label><div id="theme-options" class="filter-chips"></div>
+        <label class="field-label" for="year-select">Año de ejemplo</label><select id="year-select"><option value="">Todos los años</option></select>
+        <label class="switch-line"><input id="show-edges" type="checkbox"><span>Mostrar vínculos de similitud</span></label>
+        <div class="actions"><button id="filter-reset" class="secondary">Restablecer</button><button id="filter-apply" class="primary">Ver universo</button></div>
+      </div>
+    </section>
+
+    <section class="sheet detail-sheet" id="detail-sheet" hidden aria-label="Investigación seleccionada" tabindex="-1">
+      <div class="sheet-grip"></div><div class="sheet-head"><div><span class="eyebrow" id="detail-theme"></span><h1 id="detail-title"></h1></div><button class="close" data-close aria-label="Cerrar ficha">×</button></div>
+      <div class="sheet-section">
+        <div id="detail-id" class="record-meta"></div><p class="detail-summary" id="detail-note"></p><div id="detail-terms" class="terms"></div>
+        <div class="actions"><button class="primary" id="use-origin">Conectar desde aquí</button><button class="secondary" id="save">Guardar</button></div>
+        <div class="section-caption neighbors-caption"><span>Ideas relacionadas</span><span id="detail-neighbor-count"></span></div>
+        <p class="description">Similitud entre términos sintéticos. No son citas.</p><div id="detail-neighbors" class="neighbors"></div>
+      </div>
+    </section>
+
+    <section class="sheet route-sheet" id="route-sheet" hidden aria-label="Ruta del conocimiento" tabindex="-1">
+      <div class="sheet-grip"></div><div class="sheet-head"><div><span class="eyebrow">CONECTAR</span><h1>Ruta del conocimiento</h1></div><button class="close" data-close aria-label="Cerrar ruta">×</button></div>
+      <div class="sheet-section">
+        <p class="description" id="route-instruction">Selecciona dos investigaciones de ejemplo en el universo o mediante la búsqueda.</p>
+        <div class="endpoint"><span class="endpoint-icon">A</span><div><small>Origen</small><strong id="origin-title">Selecciona una investigación</strong></div><button id="choose-origin" class="ghost" aria-label="Buscar origen">Elegir</button></div>
+        <div class="endpoint"><span class="endpoint-icon end">B</span><div><small>Destino</small><strong id="destination-title">Selecciona otra investigación</strong></div><button id="choose-destination" class="ghost" aria-label="Buscar destino">Elegir</button></div>
+        <div class="actions route-actions"><button id="route-reset" class="secondary">Limpiar</button><button id="route-run" class="primary" disabled>Trazar ruta</button></div>
+        <div id="route-result" hidden aria-live="polite"><div class="route-result-head"><span id="route-badge">Ruta temática · BFS</span><button id="route-replay" class="ghost">Repetir</button></div><p id="route-explanation"></p><ol id="route-steps"></ol></div>
+      </div>
+    </section>
+
+    <section class="sheet search-sheet" id="library-sheet" hidden aria-label="Biblioteca" tabindex="-1">
+      <div class="sheet-grip"></div><div class="sheet-head"><div><span class="eyebrow">BIBLIOTECA</span><h1>Tu colección</h1></div><button class="close" data-close aria-label="Cerrar biblioteca">×</button></div>
+      <div class="sheet-section"><p class="description">Guarda las investigaciones de ejemplo para volver a ellas durante esta sesión.</p><div id="saved-results" class="scroll-results"></div></div>
+    </section>
+
+    <div class="hint" id="hint"><span class="hint-mark">◉</span><div><strong>Elige una investigación</strong><small>Arrastra para explorar · acerca para descubrir</small></div></div>
+    <nav class="dock" aria-label="Experiencia principal">
+      <button data-mode="explore" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explorar</span></button>
+      <button data-mode="connect" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="6.5" r="2.5"/><path d="m7.5 16 3.5-4 3 1 3-4.5"/></svg><span>Conectar</span></button>
+      <button data-mode="library" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 4h10a2 2 0 0 1 2 2v14l-5-3-5 3V6a2 2 0 0 0-2-2Z"/><path d="M10 8h4"/></svg><span>Biblioteca</span><i id="saved-dot" hidden></i></button>
+    </nav>
+    <div class="provenance"><span class="dot-key"></span> Cada punto = ejemplo sintético <button id="method-open" aria-label="Información del método">ⓘ</button></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <dialog id="method-dialog"><button class="close" id="method-close" aria-label="Cerrar información">×</button><h2>Sobre este universo</h2><p>24 ejemplos, cuatro áreas y 51 relaciones calculadas entre palabras de una fixture sintética. No son investigaciones reales ni citas verificadas. La disposición del mapa se conserva del experimento 002-B; no representa distancias científicas.</p><p>Ruta demostrativa: BFS encuentra una cadena con el mínimo número de saltos en este grafo no dirigido con aristas de coseno TF-IDF ≥ 0,35. No maximiza similitud ni representa influencia científica. El núcleo académico definitivo queda pendiente.</p><p>Visualización: deck.gl 8.9.36, motor experimental de NEXO. Los registros UNA Puno no se cargan aquí.</p></dialog>
+  <script src="../workspace/fixture.js"></script>
+  <script src="route.js"></script>
+  <script src="immersive.js"></script>
+</body>
+</html>

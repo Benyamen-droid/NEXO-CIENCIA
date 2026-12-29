@@ -1,0 +1,374 @@
+{
+  "checked_at": "2026-12-23T05:26:34.484729+00:00",
+  "scopes": [
+    {
+      "uuid": "963b5d41-fcb4-4f4f-96cf-dc9cefd3a0e5",
+      "name": "Escuela Profesional de Biología",
+      "area": "Ciencias Biomédicas",
+      "available": 431,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "fcfcb2c2-3bc4-4c73-a46f-d1a0d4530d15",
+      "name": "Escuela Profesional de Enfermería",
+      "area": "Ciencias Biomédicas",
+      "available": 686,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "d1cdcb25-2170-4c08-8461-7f4dcca30e8d",
+      "name": "Escuela Profesional de Medicina Humana",
+      "area": "Ciencias Biomédicas",
+      "available": 527,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "a1a44327-c2cf-4db5-bb96-263f3f03b45b",
+      "name": "Escuela Profesional de Medicina Veterinaria y Zootecnia",
+      "area": "Ciencias Biomédicas",
+      "available": 568,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "807392c9-7ee6-4d39-abf9-4c71aa40e52e",
+      "name": "Escuela Profesional de Nutrición Humana",
+      "area": "Ciencias Biomédicas",
+      "available": 427,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "514da8cb-b848-489d-b2e0-a1fe408d9080",
+      "name": "Escuela Profesional de Odontología",
+      "area": "Ciencias Biomédicas",
+      "available": 414,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "317845bb-36c7-408e-a305-c6e0fa41c2a4",
+      "name": "Escuela Profesional de Arquitectura y Urbanismo",
+      "area": "Ciencias de la Ingeniería",
+      "available": 340,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "942e4adf-c581-486e-9edf-944dc554de94",
+      "name": "Escuela Profesional de Físico - Matemática",
+      "area": "Ciencias de la Ingeniería",
+      "available": 78,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "be8f3f3c-f606-4d66-8599-0170d3e110e4",
+      "name": "Escuela Profesional de Ingeniería Agrícola",
+      "area": "Ciencias de la Ingeniería",
+      "available": 440,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "e640e0c6-b22a-4905-b108-87bebc58ee8d",
+      "name": "Escuela Profesional de Ingeniería Agroindustrial",
+      "area": "Ciencias de la Ingeniería",
+      "available": 301,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "7ff868ca-312b-4969-afd7-731c2996d960",
+      "name": "Escuela Profesional de Ingeniería Agronómica",
+      "area": "Ciencias de la Ingeniería",
+      "available": 357,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "b0cc446b-5e49-41c6-acc5-71755f88b92c",
+      "name": "Escuela Profesional de Ingeniería Civil",
+      "area": "Ciencias de la Ingeniería",
+      "available": 471,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "02359f6e-4f85-424a-a6af-4fedefabc1c0",
+      "name": "Escuela Profesional de Ingeniería de Minas",
+      "area": "Ciencias de la Ingeniería",
+      "available": 636,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "850fa4d3-86b2-413d-b481-490fd483cc0f",
+      "name": "Escuela Profesional de Ingeniería de Sistemas",
+      "area": "Ciencias de la Ingeniería",
+      "retained": 246,
+      "added": 0
+    },
+    {
+      "uuid": "eeef5a11-1eae-4eb3-bb23-eafd488014fb",
+      "name": "Escuela Profesional de Ingeniería Electrónica",
+      "area": "Ciencias de la Ingeniería",
+      "available": 218,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "81789598-befd-4632-8532-86115f60bf67",
+      "name": "Escuela Profesional de Ingeniería Estadística e Informática",
+      "area": "Ciencias de la Ingeniería",
+      "available": 273,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "47f75b66-74a8-46e1-b420-01d4b733a366",
+      "name": "Escuela Profesional de Ingeniería Geológica",
+      "area": "Ciencias de la Ingeniería",
+      "available": 290,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "113a0e47-a718-4384-b05e-d896c8e665c4",
+      "name": "Escuela Profesional de Ingeniería Mecánica Eléctrica",
+      "area": "Ciencias de la Ingeniería",
+      "available": 330,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "7c6c11b0-007d-4dd6-a7f5-5063533ca178",
+      "name": "Escuela Profesional de Ingeniería Metalúrgica",
+      "area": "Ciencias de la Ingeniería",
+      "available": 187,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "5d3ceccc-0899-4d44-a88e-4e700f42ba44",
+      "name": "Escuela Profesional de Ingeniería Química",
+      "area": "Ciencias de la Ingeniería",
+      "available": 205,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "f8782ecf-2017-4921-b1eb-1af3575b2003",
+      "name": "Escuela Profesional de Ingeniería Topográfica y Agrimensura",
+      "area": "Ciencias de la Ingeniería",
+      "available": 162,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "bce72f2e-3965-4fed-8919-0dfa44a38f37",
+      "name": "Escuela Profesional de Ciencias Contables",
+      "area": "Ciencias Economicas y Empresariales",
+      "available": 980,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "8738cd69-2d7b-4b51-a006-ef947340ff00",
+      "name": "Escuela Profesional de Administración",
+      "area": "Ciencias Economicas y Empresariales",
+      "available": 561,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "77732e6f-329d-4251-8cde-e9af9a7dd306",
+      "name": "Escuela Profesional de Ingeniería Económica",
+      "area": "Ciencias Economicas y Empresariales",
+      "available": 637,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "efc554aa-c1be-4149-8fc8-dab812a740a4",
+      "name": "Escuela Profesional de Turismo",
+      "area": "Ciencias Economicas y Empresariales",
+      "available": 266,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "13d81364-5414-48b6-9c0c-7b61124e155c",
+      "name": "Escuela Profesional de Antropología",
+      "area": "Ciencias Sociales",
+      "available": 219,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "63377462-5e68-41e7-9e93-b9ac9a52ff24",
+      "name": "Escuela Profesional de Arte",
+      "area": "Ciencias Sociales",
+      "available": 114,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "6472f6f2-4ae7-415b-8c50-2fed589c1083",
+      "name": "Escuela Profesional de Ciencias de la Comunicación Social",
+      "area": "Ciencias Sociales",
+      "available": 261,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "2245a81b-d63a-49c2-9b20-e84480f09cc6",
+      "name": "Escuela Profesional de Derecho",
+      "area": "Ciencias Sociales",
+      "available": 490,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "6d0191de-689d-4a60-8a99-4e4e7afbf74d",
+      "name": "Escuela Profesional de Educación Física",
+      "area": "Ciencias Sociales",
+      "available": 357,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "879e98bb-7921-459a-8976-2aba9919da92",
+      "name": "Escuela Profesional de Educación Inicial",
+      "area": "Ciencias Sociales",
+      "available": 392,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "0335169b-43bc-4751-b8b2-8dd94ecb06c5",
+      "name": "Escuela Profesional de Educación Primaria",
+      "area": "Ciencias Sociales",
+      "available": 362,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "4eecf19f-03ef-48e2-93eb-20ef33b2e77d",
+      "name": "Escuela Profesional de Educación Secundaria",
+      "area": "Ciencias Sociales",
+      "available": 1088,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "211d43e2-85bd-43b5-93be-3408585bcd93",
+      "name": "Escuela Profesional de Sociología",
+      "area": "Ciencias Sociales",
+      "available": 282,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "96bcc922-726e-415e-b16a-1fda0a6cd4b8",
+      "name": "Escuela Profesional de Trabajo Social",
+      "area": "Ciencias Sociales",
+      "available": 566,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "79b6ccc8-89df-48f9-b36e-2405f9b8d736",
+      "name": "Programas Especiales",
+      "area": "Ciencias Sociales",
+      "available": 195,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "c3a0bc05-8bcf-4894-9e06-d58f54723806",
+      "name": "1. Doctorado",
+      "area": "Posgrado",
+      "available": 888,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "5ea3a1cf-3978-415c-baf8-53d5f3813ec5",
+      "name": "2. Maestría",
+      "area": "Posgrado",
+      "available": 2685,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "b32ed216-a0e8-4f00-a7f4-1977a67cedfe",
+      "name": "3. Segunda Especialidad",
+      "area": "Posgrado",
+      "available": 1623,
+      "received": 12,
+      "invalid": 0,
+      "added": 12
+    },
+    {
+      "uuid": "7f2d683d-4ac9-40e7-ae25-870915903819",
+      "name": "Investigación FEDU",
+      "area": "Investigación FEDU",
+      "available": 1,
+      "received": 0,
+      "invalid": 1,
+      "added": 0
+    },
+    {
+      "uuid": "52bcc88c-2f3d-4ca6-87ed-4328419ab3cc",
+      "name": "Docentes investigadores",
+      "area": "Docentes investigadores",
+      "available": 5,
+      "received": 3,
+      "invalid": 2,
+      "added": 3
+    }
+  ],
+  "sample_size": 609,
+  "per_school": 12
+}

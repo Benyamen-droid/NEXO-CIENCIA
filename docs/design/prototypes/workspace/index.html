@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXO CIENCIA · Atlas experimental</title>
+  <link rel="stylesheet" href="workspace.css">
+</head>
+<body>
+  <header class="toolbar">
+    <a class="brand" href="#" aria-label="NEXO CIENCIA, atlas">
+      <span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>NEXO<strong> CIENCIA</strong><small>Atlas de conocimiento · UNA Puno</small></span>
+    </a>
+    <div class="searchbox"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Buscar por título, término o ID…" aria-label="Buscar investigaciones"><button id="clear" aria-label="Limpiar búsqueda">×</button></div>
+    <nav class="views" aria-label="Vista de datos">
+      <button data-view="map" aria-pressed="true">▧ <span>Mapa</span></button>
+      <button data-view="graph" aria-pressed="false">◎ <span>Grafo</span></button>
+      <button data-view="list" aria-pressed="false">≡ <span>Lista</span></button>
+    </nav>
+    <button id="filter-toggle" aria-expanded="false">☷ <span>Filtros</span></button>
+  </header>
+  <main class="workspace">
+    <section class="map-area" aria-label="Área de exploración">
+      <div class="contextbar"><div><h1>Atlas de investigaciones</h1><span class="subtitle">Corpus demostrativo · Ingeniería de Sistemas</span></div><span class="demo-tag"><i></i> SINTÉTICO</span></div>
+      <div id="filter-panel" hidden><h2>Refinar conjunto</h2><label for="theme-filter">Tema ilustrativo</label><select id="theme-filter"><option value="">Todos los temas</option></select><label for="year-filter">Año ilustrativo</label><select id="year-filter"><option value="">Todos los años</option></select><button id="reset-filter">Restablecer filtros</button></div>
+      <div id="map-region">
+        <div id="map" aria-label="Mapa interactivo de puntos"></div>
+        <div id="labels" aria-hidden="true"></div>
+        <div class="map-key"><span class="key-dot"></span> Investigación de ejemplo <span class="key-divider"></span><span id="key-mode">Grupos temáticos de fixture</span></div>
+        <div class="map-controls"><button id="zoom-in" aria-label="Acercar">+</button><button id="zoom-out" aria-label="Alejar">−</button><button id="fit" aria-label="Mostrar todo">⌖</button></div>
+        <div id="empty-map" hidden>No hay ejemplos con esos filtros.</div>
+        <div class="map-scale"><span></span><small>Posiciones esquemáticas</small></div>
+      </div>
+      <div id="list-region" hidden><div class="table-head"><span>ID / documento ilustrativo</span><span>Tema</span><span>Año</span></div><div id="records"></div></div>
+      <div class="legendbar">
+        <div><span id="visible-count">24</span> de 24 ejemplos visibles</div>
+        <div class="legend-themes" id="themes"></div>
+        <span class="method">Posición por grupo · sin escala científica</span>
+      </div>
+    </section>
+    <aside class="inspector" id="inspector" aria-label="Panel contextual">
+      <div class="inspector-header"><span>Explorar conjunto</span><button id="inspector-toggle" aria-label="Plegar detalle" aria-expanded="true">⌃</button></div>
+      <div id="inspector-content">
+        <div class="selection"><div class="selection-meta"><span id="detail-id">DEMO-01</span><span class="not-public">Ficha sintética</span></div><h2 id="detail-title"></h2><div id="detail-topic"></div><p class="description" id="detail-note"></p><div class="keyword-title">Términos de la ficha</div><div id="detail-keywords" class="keywords"></div><div class="selection-actions"><button id="focus-selected" class="primary">⌖ Centrar en mapa</button><button id="graph-selected">Ver relaciones</button></div></div>
+        <section class="relations"><div class="panel-heading"><h3>Vecindario de similitud</h3><small id="neighbor-count"></small></div><p>Coseno TF-IDF calculado sobre términos sintéticos. No son citas.</p><div id="neighbors"></div></section>
+        <section class="results"><div class="panel-heading"><h3>Documentos del conjunto</h3><small id="result-count"></small></div><div id="result-list"></div></section>
+      </div>
+    </aside>
+  </main>
+  <footer class="statusbar"><span><i></i> Experimento local · datos sintéticos</span><span>Motor de mapa deck.gl · patrón de Leiden Paper Map · NEXO CIENCIA</span><button id="about" aria-expanded="false">Método y atribuciones ⓘ</button></footer>
+  <dialog id="about-dialog"><h2>Método y procedencia</h2><p>24 documentos y cuatro temas de demostración fabricados para probar la interfaz. No representan el corpus UNA Puno. Las aristas se calculan por similitud de coseno TF-IDF entre términos del fixture, con umbral 0,35. Las posiciones fueron dispuestas por tema y no son un embedding ni una distancia científica.</p><p>El visor reutiliza las API Deck, OrthographicView y ScatterplotLayer de deck.gl 8.9.36, siguiendo el visor Leiden Paper Map (MIT, Juan Pablo Bascur). No utiliza sus datos ni su canalización BigQuery/UMAP. Las dependencias locales se encuentran en el entorno experimental separado y conservan las licencias.</p><button id="about-close">Cerrar</button></dialog>
+  <script src="fixture.js"></script>
+  <script src="workspace.js"></script>
+</body>
+</html>

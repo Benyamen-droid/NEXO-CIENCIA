@@ -1,0 +1,2408 @@
+{
+  "checked_at": "2026-12-22T14:25:39.826342+00:00",
+  "counts": {
+    "valid": 150
+  },
+  "items": {
+    "hdl:20.500.14082/3340": {
+      "repository_uuid": "083d1fd8-e054-4ee4-a352-1c3b75dde8a7",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3340",
+      "url": "https://repositorio.unap.edu.pe/items/083d1fd8-e054-4ee4-a352-1c3b75dde8a7",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/083d1fd8-e054-4ee4-a352-1c3b75dde8a7",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5526": {
+      "repository_uuid": "08f90c8b-303d-4ebc-aff6-5580039f9677",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5526",
+      "url": "https://repositorio.unap.edu.pe/items/08f90c8b-303d-4ebc-aff6-5580039f9677",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/08f90c8b-303d-4ebc-aff6-5580039f9677",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2400": {
+      "repository_uuid": "0ca22884-533f-4884-99a7-193d3690ae2f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2400",
+      "url": "https://repositorio.unap.edu.pe/items/0ca22884-533f-4884-99a7-193d3690ae2f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/0ca22884-533f-4884-99a7-193d3690ae2f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1792": {
+      "repository_uuid": "04d90ad3-72e7-45bf-a17e-f1bd02712d19",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1792",
+      "url": "https://repositorio.unap.edu.pe/items/04d90ad3-72e7-45bf-a17e-f1bd02712d19",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/04d90ad3-72e7-45bf-a17e-f1bd02712d19",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4211": {
+      "repository_uuid": "142078d1-e12b-4bb0-83e9-843d89fc41f6",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4211",
+      "url": "https://repositorio.unap.edu.pe/items/142078d1-e12b-4bb0-83e9-843d89fc41f6",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/142078d1-e12b-4bb0-83e9-843d89fc41f6",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1830": {
+      "repository_uuid": "152a59f0-5827-45a2-a1f5-995e301dc08f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1830",
+      "url": "https://repositorio.unap.edu.pe/items/152a59f0-5827-45a2-a1f5-995e301dc08f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/152a59f0-5827-45a2-a1f5-995e301dc08f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2808": {
+      "repository_uuid": "11e3f17c-17e2-40c4-a040-cfc04cf77b50",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2808",
+      "url": "https://repositorio.unap.edu.pe/items/11e3f17c-17e2-40c4-a040-cfc04cf77b50",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/11e3f17c-17e2-40c4-a040-cfc04cf77b50",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/13617": {
+      "repository_uuid": "12377499-d7e8-4d5c-958c-12f5a2f56a2c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/13617",
+      "url": "https://repositorio.unap.edu.pe/items/12377499-d7e8-4d5c-958c-12f5a2f56a2c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/12377499-d7e8-4d5c-958c-12f5a2f56a2c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6788": {
+      "repository_uuid": "1293b165-bb07-4767-a757-1fd8a2487f1c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6788",
+      "url": "https://repositorio.unap.edu.pe/items/1293b165-bb07-4767-a757-1fd8a2487f1c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/1293b165-bb07-4767-a757-1fd8a2487f1c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2437": {
+      "repository_uuid": "0a970b50-9184-4579-9100-dd99be58e7bc",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2437",
+      "url": "https://repositorio.unap.edu.pe/items/0a970b50-9184-4579-9100-dd99be58e7bc",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/0a970b50-9184-4579-9100-dd99be58e7bc",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2211": {
+      "repository_uuid": "0b143041-393b-4fc2-92dd-5f9d189225b2",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2211",
+      "url": "https://repositorio.unap.edu.pe/items/0b143041-393b-4fc2-92dd-5f9d189225b2",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/0b143041-393b-4fc2-92dd-5f9d189225b2",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2514": {
+      "repository_uuid": "1dee2cbe-855f-4b80-a0f8-0687d0e70ae4",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2514",
+      "url": "https://repositorio.unap.edu.pe/items/1dee2cbe-855f-4b80-a0f8-0687d0e70ae4",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/1dee2cbe-855f-4b80-a0f8-0687d0e70ae4",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6631": {
+      "repository_uuid": "2fc79e8c-e2bb-4f41-84de-fb3d01f93478",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6631",
+      "url": "https://repositorio.unap.edu.pe/items/2fc79e8c-e2bb-4f41-84de-fb3d01f93478",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/2fc79e8c-e2bb-4f41-84de-fb3d01f93478",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4005": {
+      "repository_uuid": "25741316-fe8c-40a8-8009-c9c8029750a6",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4005",
+      "url": "https://repositorio.unap.edu.pe/items/25741316-fe8c-40a8-8009-c9c8029750a6",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/25741316-fe8c-40a8-8009-c9c8029750a6",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/8372": {
+      "repository_uuid": "2b0d169e-9242-4d19-8ed3-7f44be471d24",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/8372",
+      "url": "https://repositorio.unap.edu.pe/items/2b0d169e-9242-4d19-8ed3-7f44be471d24",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/2b0d169e-9242-4d19-8ed3-7f44be471d24",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7110": {
+      "repository_uuid": "23bc4e43-6dd8-4a67-99fb-c059f67a2468",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7110",
+      "url": "https://repositorio.unap.edu.pe/items/23bc4e43-6dd8-4a67-99fb-c059f67a2468",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/23bc4e43-6dd8-4a67-99fb-c059f67a2468",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1946": {
+      "repository_uuid": "24456390-a99b-4341-aee8-da1e30c2e384",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1946",
+      "url": "https://repositorio.unap.edu.pe/items/24456390-a99b-4341-aee8-da1e30c2e384",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/24456390-a99b-4341-aee8-da1e30c2e384",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5328": {
+      "repository_uuid": "1c2f3f9a-51a1-4a48-97b6-57ca032014ed",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5328",
+      "url": "https://repositorio.unap.edu.pe/items/1c2f3f9a-51a1-4a48-97b6-57ca032014ed",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/1c2f3f9a-51a1-4a48-97b6-57ca032014ed",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2701": {
+      "repository_uuid": "319b927d-146a-4ed4-bfd6-5b26a512e69f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2701",
+      "url": "https://repositorio.unap.edu.pe/items/319b927d-146a-4ed4-bfd6-5b26a512e69f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/319b927d-146a-4ed4-bfd6-5b26a512e69f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7088": {
+      "repository_uuid": "2c5a9f38-25ea-4abb-a19b-349c2d97405b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7088",
+      "url": "https://repositorio.unap.edu.pe/items/2c5a9f38-25ea-4abb-a19b-349c2d97405b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/2c5a9f38-25ea-4abb-a19b-349c2d97405b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1675": {
+      "repository_uuid": "3deb45c8-2485-419a-bf50-ae9afbe26acd",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1675",
+      "url": "https://repositorio.unap.edu.pe/items/3deb45c8-2485-419a-bf50-ae9afbe26acd",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/3deb45c8-2485-419a-bf50-ae9afbe26acd",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/10387": {
+      "repository_uuid": "32276c29-5e8b-494c-9abf-41625b0431ff",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/10387",
+      "url": "https://repositorio.unap.edu.pe/items/32276c29-5e8b-494c-9abf-41625b0431ff",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/32276c29-5e8b-494c-9abf-41625b0431ff",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7160": {
+      "repository_uuid": "37a60b2c-b3e6-4ded-b27d-91f0fa1bcc28",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7160",
+      "url": "https://repositorio.unap.edu.pe/items/37a60b2c-b3e6-4ded-b27d-91f0fa1bcc28",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/37a60b2c-b3e6-4ded-b27d-91f0fa1bcc28",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2718": {
+      "repository_uuid": "38507915-798d-4884-a05c-2d2837eddd71",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2718",
+      "url": "https://repositorio.unap.edu.pe/items/38507915-798d-4884-a05c-2d2837eddd71",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/38507915-798d-4884-a05c-2d2837eddd71",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1911": {
+      "repository_uuid": "3b75d888-103b-4840-aec4-cca07daead77",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1911",
+      "url": "https://repositorio.unap.edu.pe/items/3b75d888-103b-4840-aec4-cca07daead77",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/3b75d888-103b-4840-aec4-cca07daead77",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/13156": {
+      "repository_uuid": "40d20274-77de-47ff-a839-355feb6846bc",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/13156",
+      "url": "https://repositorio.unap.edu.pe/items/40d20274-77de-47ff-a839-355feb6846bc",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/40d20274-77de-47ff-a839-355feb6846bc",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1913": {
+      "repository_uuid": "4209bc30-03a0-4c52-8fc7-73af3d92b397",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1913",
+      "url": "https://repositorio.unap.edu.pe/items/4209bc30-03a0-4c52-8fc7-73af3d92b397",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4209bc30-03a0-4c52-8fc7-73af3d92b397",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/9596": {
+      "repository_uuid": "426a4536-8c56-47f5-a600-8c2eb89445bf",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/9596",
+      "url": "https://repositorio.unap.edu.pe/items/426a4536-8c56-47f5-a600-8c2eb89445bf",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/426a4536-8c56-47f5-a600-8c2eb89445bf",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1925": {
+      "repository_uuid": "3589ab68-973c-4048-8c93-b18d19419d37",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1925",
+      "url": "https://repositorio.unap.edu.pe/items/3589ab68-973c-4048-8c93-b18d19419d37",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/3589ab68-973c-4048-8c93-b18d19419d37",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2687": {
+      "repository_uuid": "360f2294-637d-4254-af7f-3786a7b884c1",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2687",
+      "url": "https://repositorio.unap.edu.pe/items/360f2294-637d-4254-af7f-3786a7b884c1",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/360f2294-637d-4254-af7f-3786a7b884c1",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2368": {
+      "repository_uuid": "4f4ce7fa-1000-4706-bc64-26017825b158",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2368",
+      "url": "https://repositorio.unap.edu.pe/items/4f4ce7fa-1000-4706-bc64-26017825b158",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4f4ce7fa-1000-4706-bc64-26017825b158",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1931": {
+      "repository_uuid": "5dc169ab-894f-4a7e-a2cc-969375e9dc11",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1931",
+      "url": "https://repositorio.unap.edu.pe/items/5dc169ab-894f-4a7e-a2cc-969375e9dc11",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/5dc169ab-894f-4a7e-a2cc-969375e9dc11",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1821": {
+      "repository_uuid": "5e230eec-9e21-41a1-a96a-d2c474239c37",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1821",
+      "url": "https://repositorio.unap.edu.pe/items/5e230eec-9e21-41a1-a96a-d2c474239c37",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/5e230eec-9e21-41a1-a96a-d2c474239c37",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3020": {
+      "repository_uuid": "525a14fe-435e-4cb9-a152-14a7647749a1",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3020",
+      "url": "https://repositorio.unap.edu.pe/items/525a14fe-435e-4cb9-a152-14a7647749a1",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/525a14fe-435e-4cb9-a152-14a7647749a1",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3898": {
+      "repository_uuid": "4a26af4e-0a13-4cc4-badc-6657908ff374",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3898",
+      "url": "https://repositorio.unap.edu.pe/items/4a26af4e-0a13-4cc4-badc-6657908ff374",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4a26af4e-0a13-4cc4-badc-6657908ff374",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/11476": {
+      "repository_uuid": "4baff2ff-b49d-423d-b7cd-18511e55bddc",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/11476",
+      "url": "https://repositorio.unap.edu.pe/items/4baff2ff-b49d-423d-b7cd-18511e55bddc",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4baff2ff-b49d-423d-b7cd-18511e55bddc",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1955": {
+      "repository_uuid": "73327069-b521-444d-be63-f52368dc61ec",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1955",
+      "url": "https://repositorio.unap.edu.pe/items/73327069-b521-444d-be63-f52368dc61ec",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/73327069-b521-444d-be63-f52368dc61ec",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4653": {
+      "repository_uuid": "6f0d0233-fb01-4ea9-8191-9e97ee9348e7",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4653",
+      "url": "https://repositorio.unap.edu.pe/items/6f0d0233-fb01-4ea9-8191-9e97ee9348e7",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6f0d0233-fb01-4ea9-8191-9e97ee9348e7",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1669": {
+      "repository_uuid": "649ddaa1-330a-4a0a-a45a-6e18b63fa3e9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1669",
+      "url": "https://repositorio.unap.edu.pe/items/649ddaa1-330a-4a0a-a45a-6e18b63fa3e9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/649ddaa1-330a-4a0a-a45a-6e18b63fa3e9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3987": {
+      "repository_uuid": "6675b13a-5555-4b89-9aa5-fe4cbc7d3948",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3987",
+      "url": "https://repositorio.unap.edu.pe/items/6675b13a-5555-4b89-9aa5-fe4cbc7d3948",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6675b13a-5555-4b89-9aa5-fe4cbc7d3948",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3008": {
+      "repository_uuid": "61ae1e99-e196-4242-b346-7653ea0e61f0",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3008",
+      "url": "https://repositorio.unap.edu.pe/items/61ae1e99-e196-4242-b346-7653ea0e61f0",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/61ae1e99-e196-4242-b346-7653ea0e61f0",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2185": {
+      "repository_uuid": "6276f33c-c9d3-40fb-a495-481baaa155d2",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2185",
+      "url": "https://repositorio.unap.edu.pe/items/6276f33c-c9d3-40fb-a495-481baaa155d2",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6276f33c-c9d3-40fb-a495-481baaa155d2",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5180": {
+      "repository_uuid": "62d531a5-71e6-41cb-9b93-b1af9951be45",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5180",
+      "url": "https://repositorio.unap.edu.pe/items/62d531a5-71e6-41cb-9b93-b1af9951be45",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/62d531a5-71e6-41cb-9b93-b1af9951be45",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2716": {
+      "repository_uuid": "6ad3dbea-4866-4ab2-a682-9273e08b85dd",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2716",
+      "url": "https://repositorio.unap.edu.pe/items/6ad3dbea-4866-4ab2-a682-9273e08b85dd",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6ad3dbea-4866-4ab2-a682-9273e08b85dd",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1686": {
+      "repository_uuid": "6be37590-3950-4cda-b51e-8a2b54b0c893",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1686",
+      "url": "https://repositorio.unap.edu.pe/items/6be37590-3950-4cda-b51e-8a2b54b0c893",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6be37590-3950-4cda-b51e-8a2b54b0c893",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2380": {
+      "repository_uuid": "6fcf16f7-a12a-421d-9687-fc38d96399ca",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2380",
+      "url": "https://repositorio.unap.edu.pe/items/6fcf16f7-a12a-421d-9687-fc38d96399ca",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6fcf16f7-a12a-421d-9687-fc38d96399ca",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/14096": {
+      "repository_uuid": "710a294f-244a-42bf-8769-3afd7f1ef964",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/14096",
+      "url": "https://repositorio.unap.edu.pe/items/710a294f-244a-42bf-8769-3afd7f1ef964",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/710a294f-244a-42bf-8769-3afd7f1ef964",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/11658": {
+      "repository_uuid": "744eb1d4-479a-4778-b573-5208e8c13a90",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/11658",
+      "url": "https://repositorio.unap.edu.pe/items/744eb1d4-479a-4778-b573-5208e8c13a90",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/744eb1d4-479a-4778-b573-5208e8c13a90",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5628": {
+      "repository_uuid": "78b21cfc-c85a-4f82-ade5-34914d42f392",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5628",
+      "url": "https://repositorio.unap.edu.pe/items/78b21cfc-c85a-4f82-ade5-34914d42f392",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/78b21cfc-c85a-4f82-ade5-34914d42f392",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5561": {
+      "repository_uuid": "7c1c2c7e-80c5-417c-9c3d-0ccb8b0eb799",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5561",
+      "url": "https://repositorio.unap.edu.pe/items/7c1c2c7e-80c5-417c-9c3d-0ccb8b0eb799",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7c1c2c7e-80c5-417c-9c3d-0ccb8b0eb799",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2636": {
+      "repository_uuid": "7d1b77b1-eaa1-407a-941d-b684f72f16b7",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2636",
+      "url": "https://repositorio.unap.edu.pe/items/7d1b77b1-eaa1-407a-941d-b684f72f16b7",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7d1b77b1-eaa1-407a-941d-b684f72f16b7",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6030": {
+      "repository_uuid": "79653493-408f-4cd1-97f3-de4b1832b9c4",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6030",
+      "url": "https://repositorio.unap.edu.pe/items/79653493-408f-4cd1-97f3-de4b1832b9c4",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/79653493-408f-4cd1-97f3-de4b1832b9c4",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2180": {
+      "repository_uuid": "ab5ad074-377d-45f9-a886-3d018b2a3b63",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2180",
+      "url": "https://repositorio.unap.edu.pe/items/ab5ad074-377d-45f9-a886-3d018b2a3b63",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/ab5ad074-377d-45f9-a886-3d018b2a3b63",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5082": {
+      "repository_uuid": "9e27061c-e3c7-42b4-a68f-868eb0f4ec9f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5082",
+      "url": "https://repositorio.unap.edu.pe/items/9e27061c-e3c7-42b4-a68f-868eb0f4ec9f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9e27061c-e3c7-42b4-a68f-868eb0f4ec9f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3708": {
+      "repository_uuid": "9e4abcf0-013f-475f-9a1a-8f21a0e9b200",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3708",
+      "url": "https://repositorio.unap.edu.pe/items/9e4abcf0-013f-475f-9a1a-8f21a0e9b200",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9e4abcf0-013f-475f-9a1a-8f21a0e9b200",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/11418": {
+      "repository_uuid": "a1d4e441-2457-4c2d-92bb-4d8056b0d14f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/11418",
+      "url": "https://repositorio.unap.edu.pe/items/a1d4e441-2457-4c2d-92bb-4d8056b0d14f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a1d4e441-2457-4c2d-92bb-4d8056b0d14f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1797": {
+      "repository_uuid": "a20ebaea-0dff-421f-be66-87c4152562b8",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1797",
+      "url": "https://repositorio.unap.edu.pe/items/a20ebaea-0dff-421f-be66-87c4152562b8",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a20ebaea-0dff-421f-be66-87c4152562b8",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2671": {
+      "repository_uuid": "b3ff8e83-3b79-4c3d-85d1-1f10fa27c4f0",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2671",
+      "url": "https://repositorio.unap.edu.pe/items/b3ff8e83-3b79-4c3d-85d1-1f10fa27c4f0",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b3ff8e83-3b79-4c3d-85d1-1f10fa27c4f0",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4795": {
+      "repository_uuid": "a7bb0059-ed86-499f-89c3-4a6498854bb5",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4795",
+      "url": "https://repositorio.unap.edu.pe/items/a7bb0059-ed86-499f-89c3-4a6498854bb5",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a7bb0059-ed86-499f-89c3-4a6498854bb5",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/12023": {
+      "repository_uuid": "ae93b92e-eb18-4cf8-8eda-5873936f8b10",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/12023",
+      "url": "https://repositorio.unap.edu.pe/items/ae93b92e-eb18-4cf8-8eda-5873936f8b10",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/ae93b92e-eb18-4cf8-8eda-5873936f8b10",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1948": {
+      "repository_uuid": "b010f6f5-5db9-4d71-99ea-5773e20f1d48",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1948",
+      "url": "https://repositorio.unap.edu.pe/items/b010f6f5-5db9-4d71-99ea-5773e20f1d48",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b010f6f5-5db9-4d71-99ea-5773e20f1d48",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7552": {
+      "repository_uuid": "b0d7fa18-76ec-4e4b-b224-a2ec2693a235",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7552",
+      "url": "https://repositorio.unap.edu.pe/items/b0d7fa18-76ec-4e4b-b224-a2ec2693a235",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b0d7fa18-76ec-4e4b-b224-a2ec2693a235",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4059": {
+      "repository_uuid": "892473ea-e8dd-499d-8f57-7b0a66a54127",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4059",
+      "url": "https://repositorio.unap.edu.pe/items/892473ea-e8dd-499d-8f57-7b0a66a54127",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/892473ea-e8dd-499d-8f57-7b0a66a54127",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/9019": {
+      "repository_uuid": "ac919f6b-306b-4273-9998-e7c38fa458c9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/9019",
+      "url": "https://repositorio.unap.edu.pe/items/ac919f6b-306b-4273-9998-e7c38fa458c9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/ac919f6b-306b-4273-9998-e7c38fa458c9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/11827": {
+      "repository_uuid": "d12ce10f-3ff0-41f0-a55b-a93678b0f0a5",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/11827",
+      "url": "https://repositorio.unap.edu.pe/items/d12ce10f-3ff0-41f0-a55b-a93678b0f0a5",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/d12ce10f-3ff0-41f0-a55b-a93678b0f0a5",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/12719": {
+      "repository_uuid": "d1f62a0b-8f70-4400-9acb-e9e4d9dfed9f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/12719",
+      "url": "https://repositorio.unap.edu.pe/items/d1f62a0b-8f70-4400-9acb-e9e4d9dfed9f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/d1f62a0b-8f70-4400-9acb-e9e4d9dfed9f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2374": {
+      "repository_uuid": "c7b1a77a-eee6-4f29-a0e6-1e62bcf1e18f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2374",
+      "url": "https://repositorio.unap.edu.pe/items/c7b1a77a-eee6-4f29-a0e6-1e62bcf1e18f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/c7b1a77a-eee6-4f29-a0e6-1e62bcf1e18f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/10888": {
+      "repository_uuid": "be7d4f08-b672-4096-95db-f53409268370",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/10888",
+      "url": "https://repositorio.unap.edu.pe/items/be7d4f08-b672-4096-95db-f53409268370",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/be7d4f08-b672-4096-95db-f53409268370",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6756": {
+      "repository_uuid": "c936f98e-f93c-4c0c-ada7-6cfb29e88275",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6756",
+      "url": "https://repositorio.unap.edu.pe/items/c936f98e-f93c-4c0c-ada7-6cfb29e88275",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/c936f98e-f93c-4c0c-ada7-6cfb29e88275",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3262": {
+      "repository_uuid": "a5b845ca-4b5e-434d-9692-8387afdf0a65",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3262",
+      "url": "https://repositorio.unap.edu.pe/items/a5b845ca-4b5e-434d-9692-8387afdf0a65",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a5b845ca-4b5e-434d-9692-8387afdf0a65",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/9267": {
+      "repository_uuid": "b8b089f7-a5fd-4c0e-a984-ff88512d529c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/9267",
+      "url": "https://repositorio.unap.edu.pe/items/b8b089f7-a5fd-4c0e-a984-ff88512d529c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b8b089f7-a5fd-4c0e-a984-ff88512d529c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1841": {
+      "repository_uuid": "cde869f5-1fca-40eb-8dc0-959bc43e1b6f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1841",
+      "url": "https://repositorio.unap.edu.pe/items/cde869f5-1fca-40eb-8dc0-959bc43e1b6f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/cde869f5-1fca-40eb-8dc0-959bc43e1b6f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1832": {
+      "repository_uuid": "cfd0efd3-e42b-4e15-bc22-aa2464a84749",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1832",
+      "url": "https://repositorio.unap.edu.pe/items/cfd0efd3-e42b-4e15-bc22-aa2464a84749",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/cfd0efd3-e42b-4e15-bc22-aa2464a84749",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7851": {
+      "repository_uuid": "ae5b2fed-0da1-4f0f-ac85-88f9fdd3b462",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7851",
+      "url": "https://repositorio.unap.edu.pe/items/ae5b2fed-0da1-4f0f-ac85-88f9fdd3b462",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/ae5b2fed-0da1-4f0f-ac85-88f9fdd3b462",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/14299": {
+      "repository_uuid": "b4a9bf7e-b64c-47f9-be4b-d5799ad6fe78",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/14299",
+      "url": "https://repositorio.unap.edu.pe/items/b4a9bf7e-b64c-47f9-be4b-d5799ad6fe78",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b4a9bf7e-b64c-47f9-be4b-d5799ad6fe78",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5959": {
+      "repository_uuid": "bcd9ba0a-779a-472c-a535-5820bf436dca",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5959",
+      "url": "https://repositorio.unap.edu.pe/items/bcd9ba0a-779a-472c-a535-5820bf436dca",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/bcd9ba0a-779a-472c-a535-5820bf436dca",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/11129": {
+      "repository_uuid": "d7b2154f-ef60-45a7-ab9d-c1b48e5a657a",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/11129",
+      "url": "https://repositorio.unap.edu.pe/items/d7b2154f-ef60-45a7-ab9d-c1b48e5a657a",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/d7b2154f-ef60-45a7-ab9d-c1b48e5a657a",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2699": {
+      "repository_uuid": "d4665f1a-ecd6-435e-96aa-9535feb223fc",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2699",
+      "url": "https://repositorio.unap.edu.pe/items/d4665f1a-ecd6-435e-96aa-9535feb223fc",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/d4665f1a-ecd6-435e-96aa-9535feb223fc",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6629": {
+      "repository_uuid": "e08aaa60-06d2-4245-960d-39b526b886b9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6629",
+      "url": "https://repositorio.unap.edu.pe/items/e08aaa60-06d2-4245-960d-39b526b886b9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/e08aaa60-06d2-4245-960d-39b526b886b9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1811": {
+      "repository_uuid": "8a81280a-7aa7-4bda-b481-b3e005522da9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1811",
+      "url": "https://repositorio.unap.edu.pe/items/8a81280a-7aa7-4bda-b481-b3e005522da9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8a81280a-7aa7-4bda-b481-b3e005522da9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/1781": {
+      "repository_uuid": "8ba60ed7-e5e4-40a5-9b13-ef5fb1f3aec1",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/1781",
+      "url": "https://repositorio.unap.edu.pe/items/8ba60ed7-e5e4-40a5-9b13-ef5fb1f3aec1",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8ba60ed7-e5e4-40a5-9b13-ef5fb1f3aec1",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2242": {
+      "repository_uuid": "96ee2310-5392-4898-830d-31f84e5ca245",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2242",
+      "url": "https://repositorio.unap.edu.pe/items/96ee2310-5392-4898-830d-31f84e5ca245",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/96ee2310-5392-4898-830d-31f84e5ca245",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4501": {
+      "repository_uuid": "979f6a01-dbaf-48f7-9731-4a21780fa935",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4501",
+      "url": "https://repositorio.unap.edu.pe/items/979f6a01-dbaf-48f7-9731-4a21780fa935",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/979f6a01-dbaf-48f7-9731-4a21780fa935",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7887": {
+      "repository_uuid": "94b66b2b-a131-4f2a-8552-d31e991b8647",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7887",
+      "url": "https://repositorio.unap.edu.pe/items/94b66b2b-a131-4f2a-8552-d31e991b8647",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/94b66b2b-a131-4f2a-8552-d31e991b8647",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2175": {
+      "repository_uuid": "95682072-b7d2-4f9e-8860-7d3a8116df64",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2175",
+      "url": "https://repositorio.unap.edu.pe/items/95682072-b7d2-4f9e-8860-7d3a8116df64",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/95682072-b7d2-4f9e-8860-7d3a8116df64",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2720": {
+      "repository_uuid": "8dbcfa86-2636-4cce-a766-a317514eacb3",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2720",
+      "url": "https://repositorio.unap.edu.pe/items/8dbcfa86-2636-4cce-a766-a317514eacb3",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8dbcfa86-2636-4cce-a766-a317514eacb3",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/4209": {
+      "repository_uuid": "8e4a0ba7-bb0c-4432-962d-dff086942cd5",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/4209",
+      "url": "https://repositorio.unap.edu.pe/items/8e4a0ba7-bb0c-4432-962d-dff086942cd5",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8e4a0ba7-bb0c-4432-962d-dff086942cd5",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2304": {
+      "repository_uuid": "81d1c0a5-6fdc-4a51-bac5-e6b5b119faa2",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2304",
+      "url": "https://repositorio.unap.edu.pe/items/81d1c0a5-6fdc-4a51-bac5-e6b5b119faa2",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/81d1c0a5-6fdc-4a51-bac5-e6b5b119faa2",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/5984": {
+      "repository_uuid": "9f2be060-45da-4e75-a9d7-d83c0feff1a8",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/5984",
+      "url": "https://repositorio.unap.edu.pe/items/9f2be060-45da-4e75-a9d7-d83c0feff1a8",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9f2be060-45da-4e75-a9d7-d83c0feff1a8",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2220": {
+      "repository_uuid": "a092dabc-4885-433c-8b3c-e86bb854f1d9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2220",
+      "url": "https://repositorio.unap.edu.pe/items/a092dabc-4885-433c-8b3c-e86bb854f1d9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a092dabc-4885-433c-8b3c-e86bb854f1d9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/3797": {
+      "repository_uuid": "a0c8c661-3c00-4e91-8a46-83186a549c92",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/3797",
+      "url": "https://repositorio.unap.edu.pe/items/a0c8c661-3c00-4e91-8a46-83186a549c92",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a0c8c661-3c00-4e91-8a46-83186a549c92",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2689": {
+      "repository_uuid": "a132cead-55c0-4782-8b11-3beedd477034",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2689",
+      "url": "https://repositorio.unap.edu.pe/items/a132cead-55c0-4782-8b11-3beedd477034",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a132cead-55c0-4782-8b11-3beedd477034",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/2717": {
+      "repository_uuid": "839ec93d-58fb-4787-bf25-ef1873570da9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/2717",
+      "url": "https://repositorio.unap.edu.pe/items/839ec93d-58fb-4787-bf25-ef1873570da9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/839ec93d-58fb-4787-bf25-ef1873570da9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/7152": {
+      "repository_uuid": "84f163dc-4851-4c60-a563-23b15e2e9ac1",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/7152",
+      "url": "https://repositorio.unap.edu.pe/items/84f163dc-4851-4c60-a563-23b15e2e9ac1",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/84f163dc-4851-4c60-a563-23b15e2e9ac1",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/9801": {
+      "repository_uuid": "8ffa286d-7317-4372-8575-8766b997d258",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/9801",
+      "url": "https://repositorio.unap.edu.pe/items/8ffa286d-7317-4372-8575-8766b997d258",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8ffa286d-7317-4372-8575-8766b997d258",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/6504": {
+      "repository_uuid": "fdbbc387-ca6d-4ec0-9ede-e6f02e26ef21",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/6504",
+      "url": "https://repositorio.unap.edu.pe/items/fdbbc387-ca6d-4ec0-9ede-e6f02e26ef21",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/fdbbc387-ca6d-4ec0-9ede-e6f02e26ef21",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25892": {
+      "repository_uuid": "4c04a34e-3c57-487d-999f-cbc8f65d7fd3",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25892",
+      "url": "https://repositorio.unap.edu.pe/items/4c04a34e-3c57-487d-999f-cbc8f65d7fd3",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4c04a34e-3c57-487d-999f-cbc8f65d7fd3",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22753": {
+      "repository_uuid": "4dd66548-8a48-4481-a1a3-37de76ba7e7c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22753",
+      "url": "https://repositorio.unap.edu.pe/items/4dd66548-8a48-4481-a1a3-37de76ba7e7c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4dd66548-8a48-4481-a1a3-37de76ba7e7c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/23351": {
+      "repository_uuid": "4f3476a3-67db-4298-8b52-5c9e2d324946",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/23351",
+      "url": "https://repositorio.unap.edu.pe/items/4f3476a3-67db-4298-8b52-5c9e2d324946",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/4f3476a3-67db-4298-8b52-5c9e2d324946",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/17988": {
+      "repository_uuid": "5187ff8c-0a3b-4053-a9e8-53b9861084f4",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/17988",
+      "url": "https://repositorio.unap.edu.pe/items/5187ff8c-0a3b-4053-a9e8-53b9861084f4",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/5187ff8c-0a3b-4053-a9e8-53b9861084f4",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/26921": {
+      "repository_uuid": "51e0f7ec-49a6-4e97-9ae7-e411aa522a9b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/26921",
+      "url": "https://repositorio.unap.edu.pe/items/51e0f7ec-49a6-4e97-9ae7-e411aa522a9b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/51e0f7ec-49a6-4e97-9ae7-e411aa522a9b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/26350": {
+      "repository_uuid": "52f1c3ae-b42a-4fe0-a36b-a857d68f8b4b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/26350",
+      "url": "https://repositorio.unap.edu.pe/items/52f1c3ae-b42a-4fe0-a36b-a857d68f8b4b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/52f1c3ae-b42a-4fe0-a36b-a857d68f8b4b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19484": {
+      "repository_uuid": "53173918-1a25-48a4-81fc-b6366fbd1cd5",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19484",
+      "url": "https://repositorio.unap.edu.pe/items/53173918-1a25-48a4-81fc-b6366fbd1cd5",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/53173918-1a25-48a4-81fc-b6366fbd1cd5",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/17756": {
+      "repository_uuid": "05adf616-520e-4684-96bb-09cada2c8051",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/17756",
+      "url": "https://repositorio.unap.edu.pe/items/05adf616-520e-4684-96bb-09cada2c8051",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/05adf616-520e-4684-96bb-09cada2c8051",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/27068": {
+      "repository_uuid": "2a1642f8-0399-4885-a41f-b2488ba0fac9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/27068",
+      "url": "https://repositorio.unap.edu.pe/items/2a1642f8-0399-4885-a41f-b2488ba0fac9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/2a1642f8-0399-4885-a41f-b2488ba0fac9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/15223": {
+      "repository_uuid": "1b431805-508f-478b-8122-3311f6d34cde",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/15223",
+      "url": "https://repositorio.unap.edu.pe/items/1b431805-508f-478b-8122-3311f6d34cde",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/1b431805-508f-478b-8122-3311f6d34cde",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25903": {
+      "repository_uuid": "1b709931-7de9-4123-89a8-4cb8c4de28fd",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25903",
+      "url": "https://repositorio.unap.edu.pe/items/1b709931-7de9-4123-89a8-4cb8c4de28fd",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/1b709931-7de9-4123-89a8-4cb8c4de28fd",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19342": {
+      "repository_uuid": "25f742c3-2ca9-4fa3-8c16-1cffad9442c4",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19342",
+      "url": "https://repositorio.unap.edu.pe/items/25f742c3-2ca9-4fa3-8c16-1cffad9442c4",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/25f742c3-2ca9-4fa3-8c16-1cffad9442c4",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/17736": {
+      "repository_uuid": "7132a0b0-d32e-4642-8b50-7f67ee4d9473",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/17736",
+      "url": "https://repositorio.unap.edu.pe/items/7132a0b0-d32e-4642-8b50-7f67ee4d9473",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7132a0b0-d32e-4642-8b50-7f67ee4d9473",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/16830": {
+      "repository_uuid": "72c17a8f-6794-4c66-8404-50642d4a0486",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/16830",
+      "url": "https://repositorio.unap.edu.pe/items/72c17a8f-6794-4c66-8404-50642d4a0486",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/72c17a8f-6794-4c66-8404-50642d4a0486",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19268": {
+      "repository_uuid": "7503a28e-ca73-4165-8b81-08520b1d8aa2",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19268",
+      "url": "https://repositorio.unap.edu.pe/items/7503a28e-ca73-4165-8b81-08520b1d8aa2",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7503a28e-ca73-4165-8b81-08520b1d8aa2",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/27269": {
+      "repository_uuid": "755600af-da4f-4b0c-ad9d-ad4ed50af468",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/27269",
+      "url": "https://repositorio.unap.edu.pe/items/755600af-da4f-4b0c-ad9d-ad4ed50af468",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/755600af-da4f-4b0c-ad9d-ad4ed50af468",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22778": {
+      "repository_uuid": "762518e3-7ee6-420a-8e1f-212513e9d412",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22778",
+      "url": "https://repositorio.unap.edu.pe/items/762518e3-7ee6-420a-8e1f-212513e9d412",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/762518e3-7ee6-420a-8e1f-212513e9d412",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/27388": {
+      "repository_uuid": "3646a8c2-db23-4ead-8d37-e815c02d1c75",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/27388",
+      "url": "https://repositorio.unap.edu.pe/items/3646a8c2-db23-4ead-8d37-e815c02d1c75",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/3646a8c2-db23-4ead-8d37-e815c02d1c75",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/24474": {
+      "repository_uuid": "38fd4eb9-c6bf-405c-a3ce-bd0a744acd7d",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/24474",
+      "url": "https://repositorio.unap.edu.pe/items/38fd4eb9-c6bf-405c-a3ce-bd0a744acd7d",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/38fd4eb9-c6bf-405c-a3ce-bd0a744acd7d",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/26533": {
+      "repository_uuid": "3b4d646b-50c4-4757-9994-e3e06b46a028",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/26533",
+      "url": "https://repositorio.unap.edu.pe/items/3b4d646b-50c4-4757-9994-e3e06b46a028",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/3b4d646b-50c4-4757-9994-e3e06b46a028",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19562": {
+      "repository_uuid": "5e93126e-7815-4313-b953-faad58fa2413",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19562",
+      "url": "https://repositorio.unap.edu.pe/items/5e93126e-7815-4313-b953-faad58fa2413",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/5e93126e-7815-4313-b953-faad58fa2413",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25505": {
+      "repository_uuid": "61932d28-9f58-44a1-9448-25640111f63a",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25505",
+      "url": "https://repositorio.unap.edu.pe/items/61932d28-9f58-44a1-9448-25640111f63a",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/61932d28-9f58-44a1-9448-25640111f63a",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/18340": {
+      "repository_uuid": "63adc424-3a5f-45df-b2a8-aaa4290d2629",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/18340",
+      "url": "https://repositorio.unap.edu.pe/items/63adc424-3a5f-45df-b2a8-aaa4290d2629",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/63adc424-3a5f-45df-b2a8-aaa4290d2629",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19550": {
+      "repository_uuid": "6b897cec-464d-46bd-8bc2-25cf5b2e9bac",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19550",
+      "url": "https://repositorio.unap.edu.pe/items/6b897cec-464d-46bd-8bc2-25cf5b2e9bac",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6b897cec-464d-46bd-8bc2-25cf5b2e9bac",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25504": {
+      "repository_uuid": "6c96c169-b2af-4b28-a2e0-2a14d645833c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25504",
+      "url": "https://repositorio.unap.edu.pe/items/6c96c169-b2af-4b28-a2e0-2a14d645833c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6c96c169-b2af-4b28-a2e0-2a14d645833c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/20127": {
+      "repository_uuid": "6ed891aa-b9a1-4560-bdb6-2b655df5e14b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/20127",
+      "url": "https://repositorio.unap.edu.pe/items/6ed891aa-b9a1-4560-bdb6-2b655df5e14b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6ed891aa-b9a1-4560-bdb6-2b655df5e14b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/16245": {
+      "repository_uuid": "7cf5d7f8-1f9e-41f1-a229-446696b0b427",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/16245",
+      "url": "https://repositorio.unap.edu.pe/items/7cf5d7f8-1f9e-41f1-a229-446696b0b427",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7cf5d7f8-1f9e-41f1-a229-446696b0b427",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/27557": {
+      "repository_uuid": "665eac75-546a-48e5-8986-5994d4e594a8",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/27557",
+      "url": "https://repositorio.unap.edu.pe/items/665eac75-546a-48e5-8986-5994d4e594a8",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/665eac75-546a-48e5-8986-5994d4e594a8",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25052": {
+      "repository_uuid": "6916141c-87d0-4805-b157-74cb880fa593",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25052",
+      "url": "https://repositorio.unap.edu.pe/items/6916141c-87d0-4805-b157-74cb880fa593",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/6916141c-87d0-4805-b157-74cb880fa593",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/21452": {
+      "repository_uuid": "9a8f8d5d-f46b-4fe8-9e9b-32a88cb45fb6",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/21452",
+      "url": "https://repositorio.unap.edu.pe/items/9a8f8d5d-f46b-4fe8-9e9b-32a88cb45fb6",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9a8f8d5d-f46b-4fe8-9e9b-32a88cb45fb6",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/15947": {
+      "repository_uuid": "9f2ff153-7b4b-433d-92b4-780d9c853e9c",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/15947",
+      "url": "https://repositorio.unap.edu.pe/items/9f2ff153-7b4b-433d-92b4-780d9c853e9c",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9f2ff153-7b4b-433d-92b4-780d9c853e9c",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22809": {
+      "repository_uuid": "a7ea86f3-a881-488f-ad94-d0c95ee68cb8",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22809",
+      "url": "https://repositorio.unap.edu.pe/items/a7ea86f3-a881-488f-ad94-d0c95ee68cb8",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a7ea86f3-a881-488f-ad94-d0c95ee68cb8",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/16338": {
+      "repository_uuid": "a91faea4-37ee-479c-acf9-860a7830b07b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/16338",
+      "url": "https://repositorio.unap.edu.pe/items/a91faea4-37ee-479c-acf9-860a7830b07b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/a91faea4-37ee-479c-acf9-860a7830b07b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19868": {
+      "repository_uuid": "aa525bb5-7d19-4124-bd58-283987656518",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19868",
+      "url": "https://repositorio.unap.edu.pe/items/aa525bb5-7d19-4124-bd58-283987656518",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/aa525bb5-7d19-4124-bd58-283987656518",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/25332": {
+      "repository_uuid": "accac580-c6b5-4c44-965d-fed777ff14bb",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/25332",
+      "url": "https://repositorio.unap.edu.pe/items/accac580-c6b5-4c44-965d-fed777ff14bb",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/accac580-c6b5-4c44-965d-fed777ff14bb",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/24842": {
+      "repository_uuid": "b00f0996-f832-400a-979e-0fd1c3882c27",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/24842",
+      "url": "https://repositorio.unap.edu.pe/items/b00f0996-f832-400a-979e-0fd1c3882c27",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b00f0996-f832-400a-979e-0fd1c3882c27",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/15867": {
+      "repository_uuid": "9446b590-e6c3-4a07-8ae0-466094e785ac",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/15867",
+      "url": "https://repositorio.unap.edu.pe/items/9446b590-e6c3-4a07-8ae0-466094e785ac",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/9446b590-e6c3-4a07-8ae0-466094e785ac",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/23883": {
+      "repository_uuid": "955bd9d1-fad0-4679-af47-35d2e98a0700",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/23883",
+      "url": "https://repositorio.unap.edu.pe/items/955bd9d1-fad0-4679-af47-35d2e98a0700",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/955bd9d1-fad0-4679-af47-35d2e98a0700",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/20793": {
+      "repository_uuid": "96876f52-3a8b-4153-b3b4-c44da9988b2f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/20793",
+      "url": "https://repositorio.unap.edu.pe/items/96876f52-3a8b-4153-b3b4-c44da9988b2f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/96876f52-3a8b-4153-b3b4-c44da9988b2f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/27074": {
+      "repository_uuid": "7df1c474-37a2-4ba9-942d-e25a70227b82",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/27074",
+      "url": "https://repositorio.unap.edu.pe/items/7df1c474-37a2-4ba9-942d-e25a70227b82",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7df1c474-37a2-4ba9-942d-e25a70227b82",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/17648": {
+      "repository_uuid": "7f60aafb-0d28-4d59-8091-f33c897e257f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/17648",
+      "url": "https://repositorio.unap.edu.pe/items/7f60aafb-0d28-4d59-8091-f33c897e257f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7f60aafb-0d28-4d59-8091-f33c897e257f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/23408": {
+      "repository_uuid": "804e928c-6457-4c9f-95b8-d0aa6bca11a8",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/23408",
+      "url": "https://repositorio.unap.edu.pe/items/804e928c-6457-4c9f-95b8-d0aa6bca11a8",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/804e928c-6457-4c9f-95b8-d0aa6bca11a8",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/23352": {
+      "repository_uuid": "80554921-42a7-4247-9c28-54f2b4bca724",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/23352",
+      "url": "https://repositorio.unap.edu.pe/items/80554921-42a7-4247-9c28-54f2b4bca724",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/80554921-42a7-4247-9c28-54f2b4bca724",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/15932": {
+      "repository_uuid": "8107ece4-f6be-4fae-a919-ba642d51b051",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/15932",
+      "url": "https://repositorio.unap.edu.pe/items/8107ece4-f6be-4fae-a919-ba642d51b051",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8107ece4-f6be-4fae-a919-ba642d51b051",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/18773": {
+      "repository_uuid": "81d3a04e-cb4a-4b59-a9d0-bfe2623b900e",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/18773",
+      "url": "https://repositorio.unap.edu.pe/items/81d3a04e-cb4a-4b59-a9d0-bfe2623b900e",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/81d3a04e-cb4a-4b59-a9d0-bfe2623b900e",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22701": {
+      "repository_uuid": "8acb2bd6-dd04-4c81-94ea-5c89baed100b",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22701",
+      "url": "https://repositorio.unap.edu.pe/items/8acb2bd6-dd04-4c81-94ea-5c89baed100b",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8acb2bd6-dd04-4c81-94ea-5c89baed100b",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/17740": {
+      "repository_uuid": "b98d23b9-27a0-4a88-b52e-2f16d6a6fa4a",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/17740",
+      "url": "https://repositorio.unap.edu.pe/items/b98d23b9-27a0-4a88-b52e-2f16d6a6fa4a",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/b98d23b9-27a0-4a88-b52e-2f16d6a6fa4a",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/16316": {
+      "repository_uuid": "ba383abf-22b4-4b21-9a47-6077f97336d2",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/16316",
+      "url": "https://repositorio.unap.edu.pe/items/ba383abf-22b4-4b21-9a47-6077f97336d2",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/ba383abf-22b4-4b21-9a47-6077f97336d2",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/19127": {
+      "repository_uuid": "bad77753-0b5f-4010-8ad5-82890714f58d",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/19127",
+      "url": "https://repositorio.unap.edu.pe/items/bad77753-0b5f-4010-8ad5-82890714f58d",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/bad77753-0b5f-4010-8ad5-82890714f58d",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/15590": {
+      "repository_uuid": "bc62279d-419f-4c67-8bec-19c580bbb012",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/15590",
+      "url": "https://repositorio.unap.edu.pe/items/bc62279d-419f-4c67-8bec-19c580bbb012",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/bc62279d-419f-4c67-8bec-19c580bbb012",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22630": {
+      "repository_uuid": "8ddcb804-9289-498d-be70-98947719051f",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22630",
+      "url": "https://repositorio.unap.edu.pe/items/8ddcb804-9289-498d-be70-98947719051f",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8ddcb804-9289-498d-be70-98947719051f",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/22687": {
+      "repository_uuid": "8e6d7ceb-6142-49ed-b732-007baa787b53",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/22687",
+      "url": "https://repositorio.unap.edu.pe/items/8e6d7ceb-6142-49ed-b732-007baa787b53",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/8e6d7ceb-6142-49ed-b732-007baa787b53",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/23884": {
+      "repository_uuid": "90c32d0e-d2ef-40d1-a90d-7b41158dff9d",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/23884",
+      "url": "https://repositorio.unap.edu.pe/items/90c32d0e-d2ef-40d1-a90d-7b41158dff9d",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/90c32d0e-d2ef-40d1-a90d-7b41158dff9d",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    },
+    "hdl:20.500.14082/16649": {
+      "repository_uuid": "7d968086-6436-418d-b084-d3b58d955ec9",
+      "institutional_uri": "https://repositorio.unap.edu.pe/handle/20.500.14082/16649",
+      "url": "https://repositorio.unap.edu.pe/items/7d968086-6436-418d-b084-d3b58d955ec9",
+      "status": "valid",
+      "reason": "matching_item_citation",
+      "http_status": 200,
+      "attempts": [
+        {
+          "url": "https://repositorio.unap.edu.pe/items/7d968086-6436-418d-b084-d3b58d955ec9",
+          "status": "valid",
+          "reason": "matching_item_citation",
+          "http_status": 200
+        }
+      ]
+    }
+  }
+}
